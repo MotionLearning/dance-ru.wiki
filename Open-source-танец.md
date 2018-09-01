@@ -20,4 +20,4 @@ Open source танец в первый час учит взаимодейств�
 
 # Упражнения первого часа
 
-Упражнения на отдельной странице [здесь](https://github.com/MotionLearning/dance-ru/wiki/%D0%92%D0%B2%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5-%D1%83%D0%BF%D1%80%D0%B0%D0%B6%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2-open-source-%D1%82%D0%B0%D0%BD%D0%B5%D1%86)
+[Упражнения на отдельной странице](https://github.com/MotionLearning/dance-ru/wiki/%D0%92%D0%B2%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5-%D1%83%D0%BF%D1%80%D0%B0%D0%B6%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%B2-open-source-%D1%82%D0%B0%D0%BD%D0%B5%D1%86)
